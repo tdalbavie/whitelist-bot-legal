@@ -28,4 +28,4 @@ To the extent permitted by applicable law, the developer is not responsible for 
 These terms may be updated periodically. Continued use of the bot constitutes acceptance of the updated terms.
 
 ## 8. Contact
-Questions regarding these terms may be directed to the developer through [support email or Discord support server URL].
+Questions regarding these terms may be directed to the developer through the official CaptainSparklez Discord sub server.
