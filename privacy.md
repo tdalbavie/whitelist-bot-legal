@@ -90,6 +90,4 @@ The latest version will remain publicly available at this URL.
 
 ## 10. Contact
 
-For privacy-related questions, data access requests, or data deletion requests, please contact the Minecraft server administration team through the associated Discord server:
-
-[INSERT DISCORD SERVER INVITE OR SUPPORT CONTACT]
+For privacy-related questions, data access requests, or data deletion requests, please contact the Minecraft server administration team through the official Captain Sparklez Discord sub server.
